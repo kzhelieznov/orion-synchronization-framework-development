@@ -1,0 +1,1008 @@
+{
+    "data": {
+        "project": {
+            "name": "SomeName",
+            "id": "00000000-1dff-4f73-8806-c81c19973ac9"
+        },
+        "scenes": {
+            "__typename": "ScenesOutput",
+            "contents": [
+                {
+                    "id": "a131e413-797d-4f41-aea8-a5e8df195ebc",
+                    "name": "Test October 15 UAT",
+                    "modifiedAt": "2025-10-15T15:53:55.548Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "9353896d-9e5d-4c48-8998-e158a60e99f9",
+                        "childNodes": [
+                            {
+                                "id": "68531712-bd46-427b-860a-3f3207181e04",
+                                "name": "Aligned group",
+                                "modifiedAt": "2025-10-16T11:37:26.298Z",
+                                "cascadeModifiedAt": "2025-10-16T11:37:26.298Z",
+                                "childNodes": [
+                                    {
+                                        "id": "6df05702-e799-4eef-ab01-eac2ee4b9ca6",
+                                        "name": "NL_pointcloud_constructionsite.e57",
+                                        "modifiedAt": "2025-10-15T16:19:48.905Z",
+                                        "cascadeModifiedAt": "2025-10-15T16:19:48.905Z"
+                                    },
+                                    {
+                                        "id": "728fd4e5-0671-4065-992d-a763f1e87f54",
+                                        "name": "Level2_NL.ifc",
+                                        "modifiedAt": "2025-10-15T16:19:48.895Z",
+                                        "cascadeModifiedAt": "2025-10-15T16:19:48.895Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "26e0c350-c22c-46b2-b05e-7c79dcc79a67",
+                    "name": "NL Scene Deviation Part 2",
+                    "modifiedAt": "2025-07-23T11:58:33.618Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "9c8931f5-20fd-4069-a570-12b1e7c6fec6",
+                        "childNodes": [
+                            {
+                                "id": "234f9883-be7d-4811-bbb4-26d2bb5000db",
+                                "name": "Aligned group",
+                                "modifiedAt": "2025-08-21T09:45:43.426Z",
+                                "cascadeModifiedAt": "2025-08-21T09:45:43.426Z",
+                                "childNodes": [
+                                    {
+                                        "id": "50d62d84-e2f5-4eb9-a9aa-35a0fedb6654",
+                                        "name": "Level2_NL.ifc",
+                                        "modifiedAt": "2025-07-23T12:11:12.141Z",
+                                        "cascadeModifiedAt": "2025-07-23T12:11:12.141Z"
+                                    },
+                                    {
+                                        "id": "47ce4448-a239-4a99-a42f-90e10ac3b13d",
+                                        "name": "NL_pointcloud_constructionsite.e57",
+                                        "modifiedAt": "2025-07-23T12:11:12.167Z",
+                                        "cascadeModifiedAt": "2025-07-23T12:11:12.167Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "710b3a7a-ddf4-4575-aa45-512e68feedb2",
+                    "name": "NL Scene Daniel Deviation",
+                    "modifiedAt": "2025-07-23T11:54:49.840Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "e02de0a8-e849-4804-9018-0e089dac0931",
+                        "childNodes": [
+                            {
+                                "id": "cecdfa03-6970-4d75-916a-6f3d35a4f9c3",
+                                "name": "Aligned group",
+                                "modifiedAt": "2025-07-23T11:54:50.214Z",
+                                "cascadeModifiedAt": "2025-07-23T11:54:50.214Z",
+                                "childNodes": [
+                                    {
+                                        "id": "0272a12b-2fac-4c4f-a0a6-f49d4781459b",
+                                        "name": "Level2_NL.ifc",
+                                        "modifiedAt": "2025-07-23T11:56:48.440Z",
+                                        "cascadeModifiedAt": "2025-07-23T11:56:48.440Z"
+                                    },
+                                    {
+                                        "id": "cd46a6bc-747e-4825-aa3f-3eb7781075b6",
+                                        "name": "NL_pointcloud_constructionsite.e57",
+                                        "modifiedAt": "2025-07-23T11:54:51.837Z",
+                                        "cascadeModifiedAt": "2025-07-23T11:54:51.837Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "ee4fe28d-55a5-49dd-b22b-4166935f6db7",
+                    "name": "NL House",
+                    "modifiedAt": "2025-07-03T11:11:28.093Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "c66404d6-3526-4ccd-8da2-fbbfe83a8f79",
+                        "childNodes": [
+                            {
+                                "id": "a35e3556-0433-4588-bac6-a99d30021683",
+                                "name": "Aligned group",
+                                "modifiedAt": "2025-07-23T21:47:41.848Z",
+                                "cascadeModifiedAt": "2025-07-23T21:47:41.848Z",
+                                "childNodes": [
+                                    {
+                                        "id": "e7444eb4-8ce5-4b25-938e-a0a6a3eee435",
+                                        "name": "NL_pointcloud_constructionsite.e57",
+                                        "modifiedAt": "2025-07-23T12:24:11.659Z",
+                                        "cascadeModifiedAt": "2025-07-23T12:24:11.659Z"
+                                    },
+                                    {
+                                        "id": "ace763ce-2eac-428f-bc6c-fd785a8d344d",
+                                        "name": "Level2_NL.ifc",
+                                        "modifiedAt": "2025-07-23T12:24:11.653Z",
+                                        "cascadeModifiedAt": "2025-07-23T12:24:11.653Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "d5faf8cf-3296-4ba1-968a-cd979e35bc31",
+                    "name": "test",
+                    "modifiedAt": "2025-05-15T12:20:32.533Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "b817a669-51fd-4911-bed8-ff46040c0425",
+                        "childNodes": [
+                            {
+                                "id": "b9f0fb00-d220-489b-af7a-23b05463e2ec",
+                                "name": "Aligned group",
+                                "modifiedAt": "2025-05-15T12:20:32.865Z",
+                                "cascadeModifiedAt": "2025-05-15T12:20:32.865Z",
+                                "childNodes": [
+                                    {
+                                        "id": "e966ad97-422c-4922-93d5-4a2ff11a7075",
+                                        "name": "Ruskin Square.lgs",
+                                        "modifiedAt": "2025-05-15T12:23:40.010Z",
+                                        "cascadeModifiedAt": "2025-05-15T12:23:40.010Z"
+                                    },
+                                    {
+                                        "id": "aacb4a51-ad3f-4bc7-a233-18c464293a9a",
+                                        "name": "Ruskin_modified.ifc",
+                                        "modifiedAt": "2025-05-15T12:23:39.993Z",
+                                        "cascadeModifiedAt": "2025-05-15T12:23:39.993Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "54d66b53-1cc5-4a15-8838-349ca5862ad2",
+                    "name": "wewe",
+                    "modifiedAt": "2025-05-07T14:42:59.643Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "b3d57735-f673-4611-a4c6-51ea3dec0db7",
+                        "childNodes": [
+                            {
+                                "id": "8a689c97-d04d-49b4-95a8-63a0072e159c",
+                                "name": "Aligned group",
+                                "modifiedAt": "2025-05-07T18:28:00.197Z",
+                                "cascadeModifiedAt": "2025-05-07T18:28:00.197Z",
+                                "childNodes": [
+                                    {
+                                        "id": "6754bd91-0d76-4df0-ab30-63bbdccf62df",
+                                        "name": "Intergraph_Office_pub_pro_20201.lgsx",
+                                        "modifiedAt": "2025-05-07T20:12:45.551Z",
+                                        "cascadeModifiedAt": "2025-05-07T20:12:45.551Z"
+                                    },
+                                    {
+                                        "id": "4c1286b8-768a-4989-856f-3bbd50dc2590",
+                                        "name": "305_ARCH_041117.ifc",
+                                        "modifiedAt": "2025-05-07T20:12:45.546Z",
+                                        "cascadeModifiedAt": "2025-05-07T20:12:45.546Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "7222e38a-81cc-4227-beaf-3ebc07f34463",
+                    "name": "Test",
+                    "modifiedAt": "2025-05-07T14:26:12.937Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "18e661e9-51da-45f6-a744-265deb713e11",
+                        "childNodes": [
+                            {
+                                "id": "b48d7a93-1736-4621-aa7b-7f9c97ce305f",
+                                "name": "Aligned group",
+                                "modifiedAt": "2025-05-07T14:26:14.529Z",
+                                "cascadeModifiedAt": "2025-05-07T14:26:14.529Z",
+                                "childNodes": [
+                                    {
+                                        "id": "a7248480-482a-4a1e-9973-d713c020c8e9",
+                                        "name": "Intergraph_Office_pub_pro_20201.lgsx",
+                                        "modifiedAt": "2025-05-07T14:26:14.965Z",
+                                        "cascadeModifiedAt": "2025-05-07T14:26:14.965Z"
+                                    },
+                                    {
+                                        "id": "096f5f23-7c19-41bf-a627-7bde9907f036",
+                                        "name": "305_ARCH_041117.ifc",
+                                        "modifiedAt": "2025-05-07T14:27:19.641Z",
+                                        "cascadeModifiedAt": "2025-05-07T14:27:19.641Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "38019b39-51a9-43ac-b0c4-850cbbd85706",
+                    "name": "A-Align Scene First",
+                    "modifiedAt": "2025-05-07T14:23:15.403Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "be0e7fed-f92f-4164-80f5-b384b522cb9c",
+                        "childNodes": [
+                            {
+                                "id": "429d198d-5173-488f-ad2d-6269f248d72b",
+                                "name": "Node group",
+                                "modifiedAt": "2025-05-07T14:29:37.492Z",
+                                "cascadeModifiedAt": "2025-05-07T14:29:37.492Z",
+                                "childNodes": [
+                                    {
+                                        "id": "9a30a68f-a8ad-465d-b01d-77cb2a4405b0",
+                                        "name": "305_ARCH_041117.ifc",
+                                        "modifiedAt": "2025-05-07T14:29:38.093Z",
+                                        "cascadeModifiedAt": "2025-05-07T14:29:38.093Z"
+                                    },
+                                    {
+                                        "id": "d5e5625c-3d5b-4e24-bb83-0a352baedf16",
+                                        "name": "Intergraph_Office_pub_pro_20201.lgsx",
+                                        "modifiedAt": "2025-05-07T14:29:38.108Z",
+                                        "cascadeModifiedAt": "2025-05-07T14:29:38.108Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "8970ebf7-affb-4ba6-b228-49d73e1dd1f3",
+                    "name": "A-Align",
+                    "modifiedAt": "2025-05-07T13:07:23.326Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "b43dcf37-97fc-4c27-989b-9a8590f49a0d",
+                        "childNodes": [
+                            {
+                                "id": "1cdb058e-a433-4023-b851-c854f0ac1905",
+                                "name": "305_ARCH_041117.ifc",
+                                "modifiedAt": "2025-05-07T14:41:55.942Z",
+                                "cascadeModifiedAt": "2025-05-07T14:41:55.942Z"
+                            },
+                            {
+                                "id": "f96f1c12-d56b-47d7-b863-ebe44accb61a",
+                                "name": "Intergraph_Office_pub_pro_20201.lgsx",
+                                "modifiedAt": "2025-05-07T13:10:43.947Z",
+                                "cascadeModifiedAt": "2025-05-07T13:10:43.947Z"
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "6f7c4165-f241-4a49-92c0-cbdec0ab95c0",
+                    "name": "A-Align",
+                    "modifiedAt": "2025-05-07T12:06:26.047Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "686accb0-74d4-4db0-be98-a12ef0b5b21c",
+                        "childNodes": [
+                            {
+                                "id": "3d395b2f-e0ba-4f7c-a37f-79dd0439a9cf",
+                                "name": "Aligned group",
+                                "modifiedAt": "2025-05-07T12:06:29.618Z",
+                                "cascadeModifiedAt": "2025-05-07T12:06:29.618Z",
+                                "childNodes": [
+                                    {
+                                        "id": "a8bc74bc-4487-4859-ad65-e3015906b66a",
+                                        "name": "305_ARCH_041117.ifc",
+                                        "modifiedAt": "2025-05-14T14:05:31.158Z",
+                                        "cascadeModifiedAt": "2025-05-14T14:05:31.158Z"
+                                    },
+                                    {
+                                        "id": "c2e8ba78-65a6-40ba-a616-8f9e86fe7269",
+                                        "name": "Intergraph_Office_pub_pro_20201.lgsx",
+                                        "modifiedAt": "2025-05-14T14:05:31.171Z",
+                                        "cascadeModifiedAt": "2025-05-14T14:05:31.171Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "68971686-1aa2-43ac-9c9c-a76c6adec278",
+                    "name": "rezgvqd",
+                    "modifiedAt": "2025-04-29T08:18:00.254Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "6d4dde8f-57c2-4885-97e7-0d8471c5cb96",
+                        "childNodes": [
+                            {
+                                "id": "03b9c1ad-3eb6-44fe-9bb2-2170eb2a4fcb",
+                                "name": "Aligned group",
+                                "modifiedAt": "2025-04-29T08:18:01.374Z",
+                                "cascadeModifiedAt": "2025-04-29T08:18:01.374Z",
+                                "childNodes": [
+                                    {
+                                        "id": "b94b9830-7a02-47e4-ad27-db427213952a",
+                                        "name": "Ruskin Square.lgs",
+                                        "modifiedAt": "2025-04-29T09:22:45.174Z",
+                                        "cascadeModifiedAt": "2025-04-29T09:22:45.174Z"
+                                    },
+                                    {
+                                        "id": "d79e9380-7bbd-4741-b8a2-506d35b04d32",
+                                        "name": "Ruskin.ifc",
+                                        "modifiedAt": "2025-04-29T09:23:26.434Z",
+                                        "cascadeModifiedAt": "2025-04-29T09:23:26.434Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "e1fed8b3-1689-44f2-926b-1ddfe7eb6ce8",
+                    "name": "testt",
+                    "modifiedAt": "2025-04-29T08:15:35.237Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "a1b2403f-2675-41cd-88c4-5fab7347e3ee",
+                        "childNodes": [
+                            {
+                                "id": "1be69632-8f8c-4dc7-80b2-36c09486eaaa",
+                                "name": "Aligned group",
+                                "modifiedAt": "2025-04-29T08:15:37.994Z",
+                                "cascadeModifiedAt": "2025-04-29T08:15:37.994Z",
+                                "childNodes": [
+                                    {
+                                        "id": "d1e79944-dbb6-4e88-a1b1-6ec950e29fda",
+                                        "name": "Ruskin Square.lgs",
+                                        "modifiedAt": "2025-04-29T08:15:38.242Z",
+                                        "cascadeModifiedAt": "2025-04-29T08:15:38.242Z"
+                                    },
+                                    {
+                                        "id": "75ddff1e-e476-4ced-9481-10bd5bdf9ed9",
+                                        "name": "Ruskin.ifc",
+                                        "modifiedAt": "2025-04-29T08:15:38.360Z",
+                                        "cascadeModifiedAt": "2025-04-29T08:15:38.360Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "774ebbad-a07c-42cf-8adb-76a158c1d08b",
+                    "name": "House",
+                    "modifiedAt": "2025-04-28T14:43:15.026Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "fc12e7cc-8043-4e05-b925-094befa97f20",
+                        "childNodes": [
+                            {
+                                "id": "1099b44f-dd0a-4c3d-bebd-b20343647212",
+                                "name": "Aligned group",
+                                "modifiedAt": "2025-04-28T14:56:39.086Z",
+                                "cascadeModifiedAt": "2025-04-28T14:43:16.351Z",
+                                "childNodes": [
+                                    {
+                                        "id": "6e74973a-5654-4f45-adc8-457539a5c298",
+                                        "name": "House.ifc",
+                                        "modifiedAt": "2025-04-28T14:56:39.086Z",
+                                        "cascadeModifiedAt": "2025-04-28T14:45:16.865Z"
+                                    },
+                                    {
+                                        "id": "42780376-2860-404a-83c9-f5ff2a647561",
+                                        "name": "Bugle_Bluff_B2G_B360.e57",
+                                        "modifiedAt": "2025-04-28T14:56:39.086Z",
+                                        "cascadeModifiedAt": "2025-04-28T14:45:16.875Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "c9d2da62-7861-47e1-a550-01e3126d803f",
+                    "name": "Ruskin V342",
+                    "modifiedAt": "2025-04-10T15:12:32.974Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "830f0f45-43f7-4d4c-a501-b87f9b8cbb07",
+                        "childNodes": [
+                            {
+                                "id": "3f29ca8d-3eb9-43db-b99b-b59206c1cc62",
+                                "name": "Aligned group",
+                                "modifiedAt": "2025-04-10T16:08:56.828Z",
+                                "cascadeModifiedAt": "2025-04-10T16:08:56.828Z",
+                                "childNodes": [
+                                    {
+                                        "id": "fec7ec54-f08d-4a6b-a935-7f79c10f7da0",
+                                        "name": "Ruskin_modified.ifc",
+                                        "modifiedAt": "2025-04-10T16:09:03.733Z",
+                                        "cascadeModifiedAt": "2025-04-10T16:09:03.733Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "c0e27d33-6fcb-4ce1-8f2c-01d230d24892",
+                    "name": "testt",
+                    "modifiedAt": "2025-03-19T08:43:30.566Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "933c4344-7333-40f3-ac85-50e8e7444285",
+                        "childNodes": [
+                            {
+                                "id": "e94512bc-b0ea-41a5-b1b8-7011cc1602f5",
+                                "name": "Aligned group",
+                                "modifiedAt": "2025-03-19T08:43:31.382Z",
+                                "cascadeModifiedAt": "2025-03-19T08:43:31.382Z",
+                                "childNodes": [
+                                    {
+                                        "id": "a9bc5387-4f7f-4398-b24d-c3f41a3db2d6",
+                                        "name": "Ruskin_modified.ifc",
+                                        "modifiedAt": "2025-03-19T08:43:31.619Z",
+                                        "cascadeModifiedAt": "2025-03-19T08:43:31.619Z"
+                                    },
+                                    {
+                                        "id": "73df09f5-2b02-4a93-9096-ad92bd067a92",
+                                        "name": "Ruskin Square.lgs",
+                                        "modifiedAt": "2025-03-19T08:44:22.680Z",
+                                        "cascadeModifiedAt": "2025-03-19T08:44:22.680Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "7678ec81-4d64-4550-ac80-274f5f36038e",
+                    "name": "azfaezf",
+                    "modifiedAt": "2025-03-12T15:47:51.561Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "771118b3-a262-497a-86e9-eed5c8614ed6",
+                        "childNodes": [
+                            {
+                                "id": "7fc55704-4225-45a3-9e38-333dd52915a0",
+                                "name": "Aligned group",
+                                "modifiedAt": "2025-03-12T15:47:52.327Z",
+                                "cascadeModifiedAt": "2025-03-12T15:47:52.327Z",
+                                "childNodes": [
+                                    {
+                                        "id": "b57140b7-9401-486b-b9ae-18d19c489d03",
+                                        "name": "Ruskin_modified.rvt",
+                                        "modifiedAt": "2025-03-12T15:47:52.560Z",
+                                        "cascadeModifiedAt": "2025-03-12T15:47:52.560Z"
+                                    },
+                                    {
+                                        "id": "ab284874-3e3e-4a4a-9ddf-f1083e148d68",
+                                        "name": "Ruskin_modified.ifc",
+                                        "modifiedAt": "2025-03-12T15:47:52.567Z",
+                                        "cascadeModifiedAt": "2025-03-12T15:47:52.567Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "ba392d15-5c7a-431c-9372-b2a89972841b",
+                    "name": "ruskinAlignment",
+                    "modifiedAt": "2025-03-11T08:46:12.241Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "3c777afa-9fb2-463a-9210-caaeb9da29bd",
+                        "childNodes": [
+                            {
+                                "id": "423689c1-c2e5-4303-bea4-7881e71e87c2",
+                                "name": "Aligned group",
+                                "modifiedAt": "2025-03-11T08:46:13.818Z",
+                                "cascadeModifiedAt": "2025-03-11T08:46:13.818Z",
+                                "childNodes": [
+                                    {
+                                        "id": "5d98de1a-df2b-4c74-92f9-c2a9bf807e59",
+                                        "name": "Ruskin_modified.ifc",
+                                        "modifiedAt": "2025-05-13T15:21:39.748Z",
+                                        "cascadeModifiedAt": "2025-05-13T15:21:39.748Z"
+                                    },
+                                    {
+                                        "id": "36efccf1-fc5a-4e01-a533-a442e93cd360",
+                                        "name": "Ruskin Square.lgs",
+                                        "modifiedAt": "2025-05-13T15:21:48.011Z",
+                                        "cascadeModifiedAt": "2025-05-13T15:21:48.011Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "628456e6-8b9a-4136-b222-b6ea6a2c56bd",
+                    "name": "omniverse showcase",
+                    "modifiedAt": "2025-01-22T21:03:40.369Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "5a5ea8fc-ff0e-4f1a-9d64-3f4a2aeb6537",
+                        "childNodes": [
+                            {
+                                "id": "9115e308-97d6-4d86-8888-e7779123dd87",
+                                "name": "Factory Floor",
+                                "modifiedAt": "2025-01-22T22:16:36.891Z",
+                                "cascadeModifiedAt": "2025-01-22T22:16:36.891Z"
+                            },
+                            {
+                                "id": "c47cb978-698b-4fd6-b7fa-1a03884839b5",
+                                "name": "{\"light\":{\"type\":\"AreaLight\",\"name\":\"Area light\",\"properties\":{\"color\":2000,\"intensity\":3,\"length\":2.5,\"width\":3}}}",
+                                "modifiedAt": "2025-01-22T22:22:11.264Z",
+                                "cascadeModifiedAt": "2025-01-22T22:22:11.264Z",
+                                "childNodes": []
+                            },
+                            {
+                                "id": "090db7f5-ddd9-4301-b104-8fa7803bb38e",
+                                "name": "Node group",
+                                "modifiedAt": "2025-01-23T09:16:21.667Z",
+                                "cascadeModifiedAt": "2025-01-23T09:16:21.667Z",
+                                "childNodes": [
+                                    {
+                                        "id": "c467637e-d89a-43fa-9cc0-b45642eb842b",
+                                        "name": "{\"light\":{\"type\":\"DirectionalLight\",\"name\":\"Directional light\",\"properties\":{\"color\":8865,\"angle\":2.7,\"intensity\":5}}}",
+                                        "modifiedAt": "2025-01-23T09:16:25.635Z",
+                                        "cascadeModifiedAt": "2025-01-23T09:16:25.635Z",
+                                        "childNodes": []
+                                    },
+                                    {
+                                        "id": "607a9878-4fa5-41fa-8608-86453d6dfc4f",
+                                        "name": "{\"light\":{\"type\":\"SphereLight\",\"name\":\"Sphere light\",\"properties\":{\"color\":1464,\"intensity\":2,\"radius\":1}}}",
+                                        "modifiedAt": "2025-01-23T09:16:22.135Z",
+                                        "cascadeModifiedAt": "2025-01-23T09:16:22.135Z",
+                                        "childNodes": [
+                                            {}
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "6387a318-2392-48e8-aa3c-8f387420f5ed",
+                    "name": "NL Construction",
+                    "modifiedAt": "2024-11-25T14:15:33.113Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "9d2dd681-6000-4883-905d-93cebea54c06",
+                        "childNodes": [
+                            {
+                                "id": "abcac861-4484-4955-82d7-4393020af10a",
+                                "name": "Asset group",
+                                "modifiedAt": "2024-11-25T14:15:36.952Z",
+                                "cascadeModifiedAt": "2024-11-25T14:15:36.952Z",
+                                "childNodes": [
+                                    {
+                                        "id": "96d79647-f6f6-470c-b35e-c0a2f728480c",
+                                        "name": "Level2_NL.ifc",
+                                        "modifiedAt": "2024-11-25T14:37:03.698Z",
+                                        "cascadeModifiedAt": "2024-11-25T14:37:03.698Z"
+                                    },
+                                    {
+                                        "id": "86867562-1ad8-4050-b8b2-8b32de1d2e2e",
+                                        "name": "NL_pointcloud_constructionsite.e57",
+                                        "modifiedAt": "2024-11-26T11:18:10.205Z",
+                                        "cascadeModifiedAt": "2024-11-26T11:18:10.205Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "b2e23055-ddac-4a35-a877-06b6869eb708",
+                    "name": "NL_Scene",
+                    "modifiedAt": "2024-11-25T08:24:53.217Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "2d1a6143-932a-418f-9df2-60d476b94ae2",
+                        "childNodes": [
+                            {
+                                "id": "f67d2c36-ee1a-4548-9230-d6e70282f27a",
+                                "name": "Asset group",
+                                "modifiedAt": "2024-11-25T08:24:54.519Z",
+                                "cascadeModifiedAt": "2024-11-25T08:24:54.519Z",
+                                "childNodes": [
+                                    {
+                                        "id": "e31fb46f-5117-46f1-9d75-98efc16cdb66",
+                                        "name": "NL_pointcloud_constructionsite.e57",
+                                        "modifiedAt": "2024-11-25T08:24:55.054Z",
+                                        "cascadeModifiedAt": "2024-11-25T08:24:55.054Z"
+                                    },
+                                    {
+                                        "id": "99f91f2b-b227-47c0-bb6b-a47b709c8191",
+                                        "name": "Level2_NL.ifc",
+                                        "modifiedAt": "2024-11-25T08:25:45.029Z",
+                                        "cascadeModifiedAt": "2024-11-25T08:25:45.029Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "58f7f6f9-8b74-42f8-ac99-4f9026fa8382",
+                    "name": "Demo",
+                    "modifiedAt": "2024-11-12T22:22:28.358Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "2d62fec7-9ba9-4795-8e59-bf09887ee43f",
+                        "childNodes": [
+                            {
+                                "id": "74275866-f662-4a1d-ac30-b91face79a08",
+                                "name": "Asset group",
+                                "modifiedAt": "2024-11-12T22:22:30.016Z",
+                                "cascadeModifiedAt": "2024-11-12T22:22:30.016Z",
+                                "childNodes": [
+                                    {
+                                        "id": "dae61b96-8941-4f8d-bcb8-66fa93df2fac",
+                                        "name": "305_ARCH_041117.ifc",
+                                        "modifiedAt": "2024-11-12T22:22:30.613Z",
+                                        "cascadeModifiedAt": "2024-11-12T22:22:30.613Z"
+                                    },
+                                    {
+                                        "id": "a1e9ada8-b8fe-4bc0-bdc8-5fc87ecc9e94",
+                                        "name": "Intergraph_Office_pub_pro_20201.lgsx",
+                                        "modifiedAt": "2024-11-12T22:22:30.634Z",
+                                        "cascadeModifiedAt": "2024-11-12T22:22:30.634Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "36563f94-cf5a-47c1-b424-f2fcb79bad58",
+                    "name": "UI Test 2024.11.12",
+                    "modifiedAt": "2024-11-12T19:38:40.153Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "a35228ab-1526-4b9f-8e1a-ba8d2c4884d3",
+                        "childNodes": [
+                            {
+                                "id": "5338fe01-2e53-4485-b3f0-e96bbbf41dbf",
+                                "name": "Asset group",
+                                "modifiedAt": "2024-11-12T19:38:42.267Z",
+                                "cascadeModifiedAt": "2024-11-12T19:38:42.267Z",
+                                "childNodes": [
+                                    {
+                                        "id": "b3763e75-3dd7-45df-a6d3-ce6827fdcc8e",
+                                        "name": "Intergraph_Office_pub_pro_20201.lgsx",
+                                        "modifiedAt": "2024-11-12T19:38:43.129Z",
+                                        "cascadeModifiedAt": "2024-11-12T19:38:43.129Z"
+                                    },
+                                    {
+                                        "id": "ca142c5b-2c63-4822-a39d-2bb577bbc30d",
+                                        "name": "305_STR_081717.ifc",
+                                        "modifiedAt": "2024-11-12T19:41:05.955Z",
+                                        "cascadeModifiedAt": "2024-11-12T19:41:05.955Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "6bf63c6d-8b9d-43c8-b604-a70a69516e37",
+                    "name": "kennystest",
+                    "modifiedAt": "2024-11-06T10:11:59.399Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "7fd6bb43-2577-4f57-a9e7-4243c35301b8",
+                        "childNodes": [
+                            {
+                                "id": "4694524c-8e46-48f9-a9e1-439e4927bbc4",
+                                "name": "Asset group",
+                                "modifiedAt": "2024-11-06T10:12:00.512Z",
+                                "cascadeModifiedAt": "2024-11-06T10:12:00.512Z",
+                                "childNodes": [
+                                    {
+                                        "id": "62d8f7ba-b1bb-4dce-9303-8ff9d1481f4d",
+                                        "name": "Ruskin Square.lgs",
+                                        "modifiedAt": "2024-11-06T10:12:00.934Z",
+                                        "cascadeModifiedAt": "2024-11-06T10:12:00.934Z"
+                                    },
+                                    {
+                                        "id": "9a749a29-9895-4e55-85c8-649f0ce51462",
+                                        "name": "Ruskin.ifc",
+                                        "modifiedAt": "2024-11-06T10:12:00.951Z",
+                                        "cascadeModifiedAt": "2024-11-06T10:12:00.951Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "45ec2b1a-860a-4635-886d-d5086e718bd5",
+                    "name": "kenny",
+                    "modifiedAt": "2024-11-06T10:10:57.426Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "01342333-7600-42e3-a15e-7e150959dbcd",
+                        "childNodes": [
+                            {
+                                "id": "cbb84dc3-d4f4-458c-9e6a-aa36eb3d6288",
+                                "name": "Asset group",
+                                "modifiedAt": "2024-11-06T10:10:58.712Z",
+                                "cascadeModifiedAt": "2024-11-06T10:10:58.712Z",
+                                "childNodes": [
+                                    {
+                                        "id": "c334fddc-b0ef-47bd-b05d-6bc2c8cefcf8",
+                                        "name": "Ruskin Square.lgs",
+                                        "modifiedAt": "2024-11-06T10:11:32.636Z",
+                                        "cascadeModifiedAt": "2024-11-06T10:11:32.636Z"
+                                    },
+                                    {
+                                        "id": "61617d71-0b4a-4a8b-8c34-4c082b40aea6",
+                                        "name": "Ruskin.ifc",
+                                        "modifiedAt": "2024-11-06T10:11:28.046Z",
+                                        "cascadeModifiedAt": "2024-11-06T10:11:28.046Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "633a0aff-6876-4b79-b2c1-4374c11355a6",
+                    "name": "rgezet",
+                    "modifiedAt": "2024-11-06T10:02:46.575Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "464d5362-9a63-4fac-9828-03d3d1deac40",
+                        "childNodes": [
+                            {
+                                "id": "1dcda208-db0a-4bc5-8c27-ea12bc8029a1",
+                                "name": "Asset group",
+                                "modifiedAt": "2024-11-06T10:02:48.126Z",
+                                "cascadeModifiedAt": "2024-11-06T10:02:48.126Z",
+                                "childNodes": [
+                                    {
+                                        "id": "12d1fd79-b4fb-42ed-8c2c-4890e226c979",
+                                        "name": "Ruskin.ifc",
+                                        "modifiedAt": "2024-11-06T10:02:48.563Z",
+                                        "cascadeModifiedAt": "2024-11-06T10:02:48.563Z"
+                                    },
+                                    {
+                                        "id": "df1c4d7e-8500-4aac-b689-6cb237931e06",
+                                        "name": "Ruskin Square.lgs",
+                                        "modifiedAt": "2024-11-06T10:02:48.591Z",
+                                        "cascadeModifiedAt": "2024-11-06T10:02:48.591Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "25061232-5f8b-4393-b25a-9bfcd7fea3f8",
+                    "name": "dvsz",
+                    "modifiedAt": "2024-11-06T09:55:42.994Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "ed9f6aa1-9878-4018-a333-34a57f7b0281",
+                        "childNodes": [
+                            {
+                                "id": "d146c4c1-638d-42b7-bcd1-26cd7aaa3c08",
+                                "name": "Asset group",
+                                "modifiedAt": "2024-11-06T09:55:44.322Z",
+                                "cascadeModifiedAt": "2024-11-06T09:55:44.322Z",
+                                "childNodes": [
+                                    {
+                                        "id": "e706871c-7ffc-4419-b415-1b71fbef690f",
+                                        "name": "Ruskin Square.lgs",
+                                        "modifiedAt": "2024-11-06T09:55:44.727Z",
+                                        "cascadeModifiedAt": "2024-11-06T09:55:44.727Z"
+                                    },
+                                    {
+                                        "id": "74de0fdb-7941-4089-9395-6b3b653cf76b",
+                                        "name": "Ruskin.ifc",
+                                        "modifiedAt": "2024-11-06T09:55:44.792Z",
+                                        "cascadeModifiedAt": "2024-11-06T09:55:44.792Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "b2839090-1080-4612-8983-721ca46587af",
+                    "name": "Intergraph Office Alignment",
+                    "modifiedAt": "2024-11-04T10:49:51.008Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "328b8cb5-0308-451c-a819-7018371a53ae",
+                        "childNodes": [
+                            {
+                                "id": "1c4816dc-c860-4419-9186-8768d0fa6719",
+                                "name": "Asset group",
+                                "modifiedAt": "2024-11-04T10:49:52.195Z",
+                                "cascadeModifiedAt": "2024-11-04T10:49:52.195Z",
+                                "childNodes": [
+                                    {
+                                        "id": "c14f14d2-4ea8-4084-863b-bbd4dd857890",
+                                        "name": "305_ARCH_041117.ifc",
+                                        "modifiedAt": "2024-11-04T10:49:52.639Z",
+                                        "cascadeModifiedAt": "2024-11-04T10:49:52.639Z"
+                                    },
+                                    {
+                                        "id": "ad7e9abd-e757-4bac-abd4-4e32517d02ab",
+                                        "name": "Intergraph_Office_pub_pro_20201.lgsx",
+                                        "modifiedAt": "2024-11-04T10:49:52.878Z",
+                                        "cascadeModifiedAt": "2024-11-04T10:49:52.878Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "a053b4b2-e389-47fc-b228-3485703b35d7",
+                    "name": "test gilles",
+                    "modifiedAt": "2024-10-30T15:44:11.532Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "840748e9-ca7a-4001-8e22-943e2ee44eaf",
+                        "childNodes": [
+                            {
+                                "id": "cdd60532-11ac-4a0a-89fe-f4362a717cd7",
+                                "name": "Asset group",
+                                "modifiedAt": "2024-10-30T15:44:12.889Z",
+                                "cascadeModifiedAt": "2024-10-30T15:44:12.889Z",
+                                "childNodes": [
+                                    {
+                                        "id": "b6d962e4-41d7-4d48-8084-62a8012107bf",
+                                        "name": "Ruskin.ifc",
+                                        "modifiedAt": "2024-10-31T14:16:53.382Z",
+                                        "cascadeModifiedAt": "2024-10-31T14:16:53.382Z"
+                                    },
+                                    {
+                                        "id": "9fd2de62-2612-48ff-8432-f8ee6b4d2fcb",
+                                        "name": "Ruskin Square.lgs",
+                                        "modifiedAt": "2024-10-31T14:37:41.335Z",
+                                        "cascadeModifiedAt": "2024-10-31T14:37:41.335Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "35756c7a-7830-4215-83be-f2c96e50c8da",
+                    "name": "test alignment",
+                    "modifiedAt": "2024-10-30T13:35:45.286Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "77dcf363-8e23-4913-bb3d-07edcd2e2847",
+                        "childNodes": [
+                            {
+                                "id": "36c3452a-1361-4b3f-a22f-d2044efe1777",
+                                "name": "Asset group",
+                                "modifiedAt": "2024-10-30T13:35:46.463Z",
+                                "cascadeModifiedAt": "2024-10-30T13:35:46.463Z",
+                                "childNodes": [
+                                    {
+                                        "id": "da6cc100-18df-4b22-9acd-30f85f982b0d",
+                                        "name": "Ruskin Square.lgs",
+                                        "modifiedAt": "2024-10-30T13:38:11.446Z",
+                                        "cascadeModifiedAt": "2024-10-30T13:38:11.446Z"
+                                    },
+                                    {
+                                        "id": "7a272bfe-c936-4cb9-a175-c1d78a0e7480",
+                                        "name": "Ruskin.ifc",
+                                        "modifiedAt": "2024-10-30T13:36:25.833Z",
+                                        "cascadeModifiedAt": "2024-10-30T13:36:25.833Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "00983c17-1596-428d-a11e-714d8d67dff0",
+                    "name": "\u00a7hlkre",
+                    "modifiedAt": "2024-10-30T13:32:30.228Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "8c8805dd-dafd-4144-bb46-71bf87634a14",
+                        "childNodes": [
+                            {
+                                "id": "fd666bb6-fbba-4b8d-83d8-57aaa92aa22e",
+                                "name": "Asset group",
+                                "modifiedAt": "2024-10-30T13:32:31.313Z",
+                                "cascadeModifiedAt": "2024-10-30T13:32:31.313Z",
+                                "childNodes": [
+                                    {
+                                        "id": "d02d59ca-da58-4958-9987-c2c77d0e105d",
+                                        "name": "Ruskin.ifc",
+                                        "modifiedAt": "2024-10-30T13:38:16.295Z",
+                                        "cascadeModifiedAt": "2024-10-30T13:38:16.295Z"
+                                    },
+                                    {
+                                        "id": "a58eac69-51ce-4401-a774-cc5b12031a77",
+                                        "name": "Ruskin Square.lgs",
+                                        "modifiedAt": "2024-10-30T13:36:50.090Z",
+                                        "cascadeModifiedAt": "2024-10-30T13:36:50.090Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "3b612cc5-fd09-40c1-93d6-0891a675369a",
+                    "name": "regfsd",
+                    "modifiedAt": "2024-10-30T13:28:52.242Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "b01bbb9c-1001-4bec-b416-de1a7a3a806e",
+                        "childNodes": [
+                            {
+                                "id": "7d2ad610-462e-4bd1-80e3-8424a0e4dd0b",
+                                "name": "Asset group",
+                                "modifiedAt": "2024-10-30T13:28:53.426Z",
+                                "cascadeModifiedAt": "2024-10-30T13:28:53.426Z",
+                                "childNodes": [
+                                    {
+                                        "id": "ef719dd5-0bad-4c81-851f-7e105d1aa95a",
+                                        "name": "Ruskin.ifc",
+                                        "modifiedAt": "2024-10-30T13:29:58.698Z",
+                                        "cascadeModifiedAt": "2024-10-30T13:29:58.698Z"
+                                    },
+                                    {
+                                        "id": "65f63196-4254-49cb-9750-641dd80de0c4",
+                                        "name": "Ruskin Square.lgs",
+                                        "modifiedAt": "2024-10-30T13:30:37.809Z",
+                                        "cascadeModifiedAt": "2024-10-30T13:30:37.809Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                },
+                {
+                    "id": "7b1e86c0-9e3d-4c65-882e-3b42bcb13408",
+                    "name": "ayo",
+                    "modifiedAt": "2024-10-30T13:10:09.042Z",
+                    "type": "SWARM_SCANNING",
+                    "rootNode": {
+                        "id": "35209bd2-b4dc-47c7-8b22-9a7222f32ecf",
+                        "childNodes": [
+                            {
+                                "id": "4c93ae4e-f4bd-446b-9cd7-f4c4fef13c95",
+                                "name": "Asset group",
+                                "modifiedAt": "2024-10-30T13:13:21.291Z",
+                                "cascadeModifiedAt": "2024-10-30T13:13:21.291Z",
+                                "childNodes": [
+                                    {
+                                        "id": "47ef952d-d720-4c18-aaa4-a28b6a006d6b",
+                                        "name": "Ruskin.ifc",
+                                        "modifiedAt": "2024-10-30T13:28:33.103Z",
+                                        "cascadeModifiedAt": "2024-10-30T13:28:33.103Z"
+                                    },
+                                    {
+                                        "id": "2e8aafce-bb03-4886-b949-2f40a467621b",
+                                        "name": "Ruskin Square.lgs",
+                                        "modifiedAt": "2024-10-30T13:27:48.433Z",
+                                        "cascadeModifiedAt": "2024-10-30T13:27:48.433Z"
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+    }
+}
